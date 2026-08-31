@@ -74,7 +74,7 @@ export function SiteHeader() {
 
         <a
           href="#contato"
-          className="hidden min-h-12 items-center gap-3 border border-apex-red bg-apex-red px-5 text-xs font-extrabold uppercase tracking-[0.14em] text-white transition-colors hover:bg-transparent lg:inline-flex"
+          className="hidden min-h-12 items-center gap-3 border border-apex-red-action bg-apex-red px-5 text-xs font-extrabold uppercase tracking-[0.14em] text-white transition-colors hover:bg-transparent lg:inline-flex"
         >
           Solicitar avaliação
           <ArrowUpRight aria-hidden="true" size={17} />
@@ -83,7 +83,7 @@ export function SiteHeader() {
         <button
           type="button"
           onClick={() => setMenuOpen((current) => !current)}
-          className="grid size-12 place-items-center border border-white/15 text-white transition-colors hover:border-apex-red hover:text-apex-red lg:hidden"
+          className="grid size-12 place-items-center border border-white/15 text-white transition-colors hover:border-apex-red-action hover:text-apex-red lg:hidden"
           aria-expanded={menuOpen}
           aria-controls="mobile-navigation"
           aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
@@ -122,7 +122,7 @@ export function SiteHeader() {
           <a
             href="#contato"
             onClick={closeMenu}
-            className="mt-8 flex min-h-14 items-center justify-center gap-3 bg-apex-red px-6 text-xs font-extrabold uppercase tracking-[0.16em] text-white"
+            className="mt-8 flex min-h-14 items-center justify-center gap-3 bg-apex-red-action px-6 text-xs font-extrabold uppercase tracking-[0.16em] text-white"
           >
             Solicitar avaliação
             <ArrowUpRight aria-hidden="true" size={18} />

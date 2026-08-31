@@ -6,6 +6,7 @@
   --apex-ivory: #f2efe8;
   --apex-steel: #8d949c;
   --apex-red: #e53b32;
+  --apex-red-action: #d5332c;
 
   --background: var(--apex-black);
   --foreground: var(--apex-ivory);
@@ -17,6 +18,7 @@
   --color-apex-ivory: var(--apex-ivory);
   --color-apex-steel: var(--apex-steel);
   --color-apex-red: var(--apex-red);
+  --color-apex-red-action: var(--apex-red-action);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);

@@ -15,7 +15,7 @@ export default function Home() {
     <>
       <a
         href="#conteudo-principal"
-        className="fixed left-4 top-4 z-[100] -translate-y-24 bg-apex-red px-4 py-3 text-xs font-extrabold uppercase tracking-[0.14em] text-white transition-transform focus:translate-y-0"
+        className="fixed left-4 top-4 z-[100] -translate-y-24 bg-apex-red-action px-4 py-3 text-xs font-extrabold uppercase tracking-[0.14em] text-white transition-transform focus:translate-y-0"
       >
         Pular para o conteúdo
       </a>

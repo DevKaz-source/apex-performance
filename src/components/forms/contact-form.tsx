@@ -121,7 +121,7 @@ export function ContactForm() {
 
       <button
         type="submit"
-        className="mt-6 inline-flex min-h-14 w-full items-center justify-center gap-3 bg-apex-red px-7 text-xs font-extrabold uppercase tracking-[0.16em] text-white transition-colors hover:bg-apex-black sm:w-auto"
+        className="mt-6 inline-flex min-h-14 w-full items-center justify-center gap-3 bg-apex-red-action px-7 text-xs font-extrabold uppercase tracking-[0.16em] text-white transition-colors hover:bg-apex-black sm:w-auto"
       >
         Preparar mensagem
         <MessageCircle aria-hidden="true" size={18} strokeWidth={1.8} />

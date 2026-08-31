@@ -59,7 +59,7 @@ export function BeforeAfterSlider() {
         className="pointer-events-none absolute inset-y-0 z-30 w-px bg-white shadow-[0_0_22px_rgba(0,0,0,0.65)]"
         style={{ left: `${position}%` }}
       >
-        <span className="absolute left-1/2 top-1/2 grid size-12 -translate-x-1/2 -translate-y-1/2 place-items-center border border-white/35 bg-apex-red text-white shadow-xl sm:size-14">
+        <span className="absolute left-1/2 top-1/2 grid size-12 -translate-x-1/2 -translate-y-1/2 place-items-center border border-white/35 bg-apex-red-action text-white shadow-xl sm:size-14">
           <MoveHorizontal size={22} strokeWidth={1.7} />
         </span>
       </div>

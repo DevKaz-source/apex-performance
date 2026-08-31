@@ -9,7 +9,7 @@ export function AuthorityStrip() {
     >
       <Container className="grid lg:grid-cols-[1fr_3fr]">
         <div className="flex min-h-28 items-center border-b border-white/10 py-6 lg:border-b-0 lg:border-r lg:pr-10">
-          <p className="text-[0.62rem] font-extrabold uppercase leading-5 tracking-[0.22em] text-white/45">
+          <p className="text-[0.62rem] font-extrabold uppercase leading-5 tracking-[0.22em] text-white/55">
             Padrão Apex
             <span className="block text-white">Precisão sem atalhos</span>
           </p>
@@ -25,7 +25,7 @@ export function AuthorityStrip() {
                 {metric.value}
               </strong>
 
-              <span className="max-w-24 text-[0.6rem] font-bold uppercase leading-4 tracking-[0.16em] text-white/45">
+              <span className="max-w-24 text-[0.6rem] font-bold uppercase leading-4 tracking-[0.16em] text-white/55">
                 {metric.label}
               </span>
             </div>

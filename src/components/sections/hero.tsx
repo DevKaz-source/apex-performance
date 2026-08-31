@@ -68,7 +68,7 @@ export function Hero() {
             <div className="apex-reveal apex-reveal-delay-3 mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row">
               <a
                 href="#contato"
-                className="inline-flex min-h-14 items-center justify-center gap-3 bg-apex-red px-7 text-xs font-extrabold uppercase tracking-[0.16em] text-white transition-colors hover:bg-white hover:text-apex-black sm:min-w-56"
+                className="inline-flex min-h-14 items-center justify-center gap-3 bg-apex-red-action px-7 text-xs font-extrabold uppercase tracking-[0.16em] text-white transition-colors hover:bg-white hover:text-apex-black sm:min-w-56"
               >
                 Solicitar avaliação
                 <ArrowUpRight aria-hidden="true" size={18} />
