@@ -127,13 +127,18 @@ O projeto foi validado com:
 
 ## Status
 
-MVP visual e funcional concluído. Próximas entregas:
+MVP visual, funcional e publicado.
 
-- publicação da demonstração;
+Próximas entregas:
+
 - captura das imagens finais do case;
 - auditoria de performance e acessibilidade;
-- inclusão do link público neste README.
+- preparação da descrição comercial do projeto.
 
 ## Autor
 
 Desenvolvido por [DevKaz-source](https://github.com/DevKaz-source) como projeto de portfólio profissional.
+
+## Demonstração online
+
+[Acessar o site publicado](https://apex-performance-ashen.vercel.app/)
