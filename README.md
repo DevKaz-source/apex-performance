@@ -1,97 +1,99 @@
+[Português](README.pt-BR.md)
+
 # Apex Performance
 
-Site comercial premium e responsivo para uma empresa fictícia de estética automotiva, desenvolvido como projeto de portfólio para demonstrar capacidade de entregar uma experiência web completa — da direção visual à implementação.
+A premium, responsive commercial website for a fictional automotive detailing company, built as a portfolio project to demonstrate end-to-end web delivery — from visual direction to implementation.
 
-> **Projeto conceitual:** a Apex Performance, seus contatos, endereço, indicadores e depoimentos são fictícios e existem exclusivamente para demonstração de portfólio.
+> **Concept project:** Apex Performance, its contact details, address, performance indicators, and testimonials are fictional and exist exclusively for portfolio demonstration purposes.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-configurado-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-configured-4B32C3?style=flat-square&logo=eslint&logoColor=white)
 
-## Demonstração online
+## Live demo
 
-**[Acessar a Apex Performance →](https://apex-performance-ashen.vercel.app/)**
+**[Visit Apex Performance →](https://apex-performance-ashen.vercel.app/)**
 
 ## Interface
 
-[![Hero da Apex Performance em desktop](./docs/screenshots/apex-desktop-hero.png)](https://apex-performance-ashen.vercel.app/)
+[![Apex Performance desktop hero](./docs/screenshots/apex-desktop-hero.png)](https://apex-performance-ashen.vercel.app/)
 
-### Experiência desktop
+### Desktop experience
 
-![Seção de serviços da Apex Performance](./docs/screenshots/apex-desktop-services.png)
+![Apex Performance services section](./docs/screenshots/apex-desktop-services.png)
 
-![Comparador de resultados antes e depois](./docs/screenshots/apex-desktop-results.png)
+![Interactive before-and-after results comparison](./docs/screenshots/apex-desktop-results.png)
 
-### Experiência mobile
+### Mobile experience
 
 <p align="center">
-  <img src="./docs/screenshots/apex-mobile-hero.png" alt="Hero responsivo da Apex Performance" width="360">
-  <img src="./docs/screenshots/apex-mobile-location.png" alt="Localização da Apex Performance em dispositivo móvel" width="360">
+  <img src="./docs/screenshots/apex-mobile-hero.png" alt="Apex Performance responsive hero" width="360">
+  <img src="./docs/screenshots/apex-mobile-location.png" alt="Apex Performance location section on a mobile device" width="360">
 </p>
 
-## Visão do projeto
+## Project vision
 
-A proposta foi construir uma presença digital convincente para uma marca automotiva premium, evitando a aparência de template genérico. O resultado combina direção de arte editorial, tipografia de alto impacto, contraste forte e interações discretas para comunicar precisão, tecnologia e exclusividade.
+The goal was to create a convincing digital presence for a premium automotive brand while avoiding the appearance of a generic template. The result combines editorial art direction, high-impact typography, strong contrast, and restrained interactions to communicate precision, technology, and exclusivity.
 
-O projeto também foi estruturado como uma base reaproveitável para futuros sites comerciais de clínicas, escritórios, restaurantes, barbearias, academias e outros negócios locais.
+The project was also structured as a reusable foundation for future commercial websites targeting clinics, law firms, restaurants, barbershops, gyms, and other local businesses.
 
-## Principais recursos
+## Key features
 
-- Navbar responsiva com menu mobile acessível;
-- hero section com direção visual premium e animação de entrada sutil;
-- apresentação de serviços e diferenciais;
-- comparador interativo de antes e depois;
-- processo de atendimento em quatro etapas;
-- depoimentos claramente identificados como demonstrativos;
-- FAQ acessível utilizando elementos HTML nativos;
-- localização demonstrativa com mapa incorporado;
-- formulário com validação nativa que prepara uma mensagem para o WhatsApp;
-- botão flutuante de WhatsApp;
-- footer completo com navegação e aviso de projeto conceitual;
-- metadata, favicon, foco visível e suporte a movimento reduzido;
-- layout otimizado para desktop, tablet e mobile.
+- Responsive navigation bar with an accessible mobile menu
+- Premium hero section with subtle entrance animation
+- Services and company differentiators
+- Interactive before-and-after comparison
+- Four-step customer service process
+- Demonstration testimonials clearly identified as fictional
+- Accessible FAQ using native HTML elements
+- Demonstration location with an embedded map
+- Contact form with native validation that prepares a structured WhatsApp message
+- Floating WhatsApp shortcut
+- Complete footer with navigation and concept-project disclaimer
+- Metadata, favicon, visible focus states, and reduced-motion support
+- Layout optimized for desktop, tablet, and mobile devices
 
-## Stack
+## Tech stack
 
-- **Next.js 16** — App Router, otimização de imagens e geração estática;
-- **React** — composição da interface e interações isoladas;
-- **TypeScript** — segurança de tipos e manutenção do código;
-- **Tailwind CSS 4** — sistema visual, responsividade e design tokens;
-- **Lucide React** — ícones leves e consistentes;
-- **ESLint** — padronização e análise estática.
+- **Next.js 16** — App Router, image optimization, and static generation
+- **React** — interface composition and isolated interactive components
+- **TypeScript** — type safety and maintainable code
+- **Tailwind CSS 4** — visual system, responsive design, and design tokens
+- **Lucide React** — lightweight and consistent icons
+- **ESLint** — static analysis and code consistency
 
-## Decisões técnicas
+## Technical decisions
 
-### Conteúdo centralizado
+### Centralized content
 
-Serviços, métricas, diferenciais, processo, depoimentos, FAQ e dados de contato ficam centralizados em `src/config/site.ts`. Isso reduz repetição e facilita adaptar o projeto para outro segmento.
+Services, metrics, differentiators, process steps, testimonials, FAQ entries, and contact information are centralized in `src/config/site.ts`. This reduces repetition and makes the project easier to adapt to other business segments.
 
-### Componentização por responsabilidade
+### Responsibility-based component architecture
 
-As seções, componentes de layout, elementos compartilhados e componentes interativos foram separados por função. Componentes client-side são utilizados somente onde existe interação real, como menu mobile, comparador e formulário.
+Sections, layout components, shared elements, and interactive components are separated according to their responsibilities. Client-side components are used only where real interaction is required, such as the mobile menu, comparison slider, and contact form.
 
-### Formulário sem armazenamento de dados
+### Contact form without data storage
 
-O formulário valida os campos no navegador e monta uma mensagem organizada para o WhatsApp. Nenhum dado é salvo pela aplicação. Em uma adaptação para cliente real, o número da empresa pode ser configurado no link de destino.
+The contact form validates fields in the browser and creates an organized WhatsApp message. No information is stored by the application. In a real client project, the destination link can be configured with the company’s WhatsApp number.
 
-### Empresa fictícia e indexação
+### Fictional company and search indexing
 
-Como este é um case conceitual, a indexação por mecanismos de busca permanece desativada. Isso evita que a Apex Performance seja interpretada como uma empresa real. Em um projeto comercial verdadeiro, essa configuração seria alterada e complementada com domínio, metadata social e SEO local.
+Because this is a conceptual case study, search engine indexing remains disabled. This prevents Apex Performance from being interpreted as a real business. For a real commercial project, this configuration would be updated and complemented with a custom domain, social metadata, and local SEO.
 
-### Acessibilidade
+### Accessibility
 
-- HTML semântico;
-- link para pular diretamente ao conteúdo principal;
-- navegação por teclado;
-- foco visível;
-- textos alternativos nas imagens;
-- labels associados aos campos;
-- mensagens dinâmicas anunciadas por `aria-live`;
-- suporte a `prefers-reduced-motion`;
-- controles do comparador acessíveis por teclado.
+- Semantic HTML
+- Skip link to the main content
+- Keyboard navigation
+- Visible focus states
+- Alternative text for images
+- Labels associated with form controls
+- Dynamic messages announced through `aria-live`
+- Support for `prefers-reduced-motion`
+- Keyboard-accessible comparison controls
 
-## Estrutura
+## Project structure
 
 ```text
 src/
@@ -109,14 +111,14 @@ src/
     └── site.ts
 ```
 
-## Executando localmente
+## Running locally
 
-### Requisitos
+### Requirements
 
-- Node.js 20 ou superior;
-- npm.
+- Node.js 20 or later
+- npm
 
-### Instalação
+### Installation
 
 ```bash
 git clone https://github.com/DevKaz-source/apex-performance.git
@@ -125,9 +127,9 @@ npm install
 npm run dev
 ```
 
-Acesse [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000).
 
-## Scripts
+## Available scripts
 
 ```bash
 npm run dev
@@ -136,26 +138,26 @@ npm run build
 npm run start
 ```
 
-## Validação
+## Validation
 
-O projeto foi validado com:
+The project was validated through:
 
-- ESLint sem erros;
-- verificação de TypeScript concluída;
-- build de produção concluído;
-- página principal prerenderizada como conteúdo estático;
-- testes manuais das interações em desktop e mobile.
+- ESLint with no errors
+- Successful TypeScript verification
+- Successful production build
+- Static prerendering of the main page
+- Manual interaction testing on desktop and mobile devices
 
 ## Status
 
-MVP visual, funcional e publicado.
+The visual and functional MVP is completed and deployed.
 
-Próximas entregas:
+Next deliverables:
 
-- captura das imagens finais do case;
-- auditoria de performance e acessibilidade;
-- preparação da descrição comercial do projeto.
+- Performance and accessibility audit
+- GitHub social preview image
+- Commercial case study and platform presentation copy
 
-## Autor
+## Author
 
-Desenvolvido por [DevKaz-source](https://github.com/DevKaz-source) como projeto de portfólio profissional.
+Developed by [DevKaz-source](https://github.com/DevKaz-source) as a professional portfolio project.
