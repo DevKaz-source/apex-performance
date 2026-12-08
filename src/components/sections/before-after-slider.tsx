@@ -14,7 +14,7 @@ export function BeforeAfterSlider() {
         src="/images/apex-before.webp"
         alt="Veículo antes do processo de detalhamento, com pintura opaca e marcas superficiais"
         fill
-        sizes="(max-width: 640px) 100vw, 1280px"
+        sizes="(max-width: 639px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 64px), (max-width: 1440px) calc(100vw - 96px), 1344px"
         className="object-cover object-[68%_center] sm:object-center"
       />
 
@@ -26,7 +26,7 @@ export function BeforeAfterSlider() {
           src="/images/apex-hero.webp"
           alt="O mesmo veículo depois do detalhamento, com brilho e reflexos restaurados"
           fill
-          sizes="(max-width: 640px) 100vw, 1280px"
+          sizes="(max-width: 639px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 64px), (max-width: 1440px) calc(100vw - 96px), 1344px"
           className="object-cover object-[68%_center] sm:object-center"
         />
       </div>
@@ -51,7 +51,7 @@ export function BeforeAfterSlider() {
         value={position}
         onChange={(event) => setPosition(Number(event.target.value))}
         aria-valuetext={`${position}% da imagem depois visível`}
-        className="peer absolute inset-0 z-40 h-full w-full cursor-ew-resize opacity-0"
+        className="peer absolute inset-0 z-40 h-full w-full touch-pan-y cursor-ew-resize opacity-0"
       />
 
       <div

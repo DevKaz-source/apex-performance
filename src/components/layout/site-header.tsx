@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 import { Container } from "@/components/shared/container";
@@ -9,6 +9,7 @@ import { siteConfig } from "@/config/site";
 
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuToggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -16,7 +17,10 @@ export function SiteHeader() {
     const previousOverflow = document.body.style.overflow;
 
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setMenuOpen(false);
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        menuToggleRef.current?.focus();
+      }
     };
 
     document.body.style.overflow = "hidden";
@@ -82,6 +86,7 @@ export function SiteHeader() {
 
         <button
           type="button"
+          ref={menuToggleRef}
           onClick={() => setMenuOpen((current) => !current)}
           className="grid size-12 place-items-center border border-white/15 text-white transition-colors hover:border-apex-red-action hover:text-apex-red lg:hidden"
           aria-expanded={menuOpen}
@@ -94,7 +99,7 @@ export function SiteHeader() {
 
       <div
         id="mobile-navigation"
-        className={`absolute inset-x-0 top-20 min-h-[calc(100svh-5rem)] border-t border-white/10 bg-apex-black px-5 py-10 transition-all duration-300 lg:hidden ${
+        className={`absolute inset-x-0 top-20 h-[calc(100svh-5rem)] overflow-y-auto overscroll-contain border-t border-white/10 bg-apex-black px-5 py-10 transition-all duration-300 lg:hidden ${
           menuOpen
             ? "visible translate-y-0 opacity-100"
             : "invisible -translate-y-3 opacity-0"

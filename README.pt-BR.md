@@ -48,7 +48,7 @@ O projeto também foi estruturado como uma base reaproveitável para futuros sit
 - depoimentos claramente identificados como demonstrativos;
 - FAQ acessível utilizando elementos HTML nativos;
 - localização demonstrativa com mapa incorporado;
-- formulário com validação nativa que prepara uma mensagem para o WhatsApp;
+- formulário com validação nativa e prévia local baseada apenas em exemplos;
 - botão flutuante de WhatsApp;
 - footer completo com navegação e aviso de projeto conceitual;
 - metadata, favicon, foco visível e suporte a movimento reduzido;
@@ -75,7 +75,7 @@ As seções, componentes de layout, elementos compartilhados e componentes inter
 
 ### Formulário sem armazenamento de dados
 
-O formulário valida os campos no navegador e monta uma mensagem organizada para o WhatsApp. Nenhum dado é salvo pela aplicação. Em uma adaptação para cliente real, o número da empresa pode ser configurado no link de destino.
+O formulário aceita apenas exemplos e mostra uma prévia local, sem coletar dados pessoais nem abrir o WhatsApp automaticamente. Um link separado permite abrir o exemplo no WhatsApp, sem destinatário definido. O site não envia mensagens. A localização no mapa é ilustrativa.
 
 ### Empresa fictícia e indexação
 
@@ -115,7 +115,7 @@ src/
 
 ### Requisitos
 
-- Node.js 20 ou superior;
+- Node.js 24 LTS (utilizado no CI);
 - npm.
 
 ### Instalação
@@ -161,3 +161,11 @@ Próximas entregas:
 ## Autor
 
 Desenvolvido por [DevKaz-source](https://github.com/DevKaz-source) como projeto de portfólio profissional.
+
+## Validação automatizada
+
+Execute `npm ci`, `npm run lint`, `npm run typecheck`, `npm run build`,
+`npx playwright install chromium` e `npm run test:e2e`. Os testes em Chromium cobrem foco e teclado,
+toque em tela pequena, a prévia do formulário e os avisos de ficção sem chamar serviços externos.
+
+[Resultados da validação técnica](docs/validacao-tecnica.md)

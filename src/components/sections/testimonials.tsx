@@ -29,8 +29,8 @@ export function Testimonials() {
           </div>
 
           <p className="max-w-md text-sm leading-7 text-white/55 lg:col-span-3 lg:text-base">
-            Relatos demonstrativos que representam a experiência de atendimento
-            projetada para a Apex.
+            Depoimentos fictícios, escritos para ilustrar a experiência de
+            atendimento proposta para este portfólio.
           </p>
         </div>
 

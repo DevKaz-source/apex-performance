@@ -6,48 +6,37 @@ import { ArrowUpRight, MessageCircle } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
 
+const demoVehicles = ["Porsche Macan", "BMW M340i", "Audi RS Q3"];
+const demoNotes = ["Priorizar a pintura", "Avaliar proteção externa"];
+
 const fieldClassName =
   "min-h-13 w-full border border-apex-black/20 bg-transparent px-4 text-sm text-apex-black outline-none transition-colors placeholder:text-apex-black/35 focus:border-apex-red";
 
 export function ContactForm() {
-  const [status, setStatus] = useState("");
+  const [preview, setPreview] = useState("");
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
-    const form = event.currentTarget;
-    const data = new FormData(form);
+    const data = new FormData(event.currentTarget);
+    const vehicle = demoVehicles.find((item) => item === data.get("vehicle"));
+    const service = siteConfig.services.find((item) => item.name === data.get("service"));
+    const note = demoNotes.find((item) => item === data.get("message"));
 
-    const name = String(data.get("name") ?? "");
-    const phone = String(data.get("phone") ?? "");
-    const vehicle = String(data.get("vehicle") ?? "");
-    const service = String(data.get("service") ?? "");
-    const message = String(data.get("message") ?? "");
+    if (!vehicle || !service) return;
 
-    const whatsappMessage = [
-      "Olá! Gostaria de solicitar uma avaliação na Apex Performance.",
-      "",
-      `Nome: ${name}`,
-      `Telefone: ${phone}`,
+    setPreview([
+      "Mensagem fictícia para a demonstração Apex Performance.",
       `Veículo: ${vehicle}`,
-      `Interesse: ${service}`,
-      message ? `Observações: ${message}` : "",
-    ]
-      .filter(Boolean)
-      .join("\n");
-
-    window.open(
-      `https://wa.me/?text=${encodeURIComponent(whatsappMessage)}`,
-      "_blank",
-      "noopener,noreferrer",
-    );
-
-    setStatus("Mensagem preparada. Conclua o envio no WhatsApp.");
+      `Interesse: ${service.name}`,
+      note ? `Observações: ${note}` : "",
+    ].filter(Boolean).join("\n"));
   }
 
   return (
     <form
       onSubmit={handleSubmit}
+      onChange={() => setPreview("")}
       className="mt-8"
       aria-describedby="form-status"
     >
@@ -55,11 +44,9 @@ export function ContactForm() {
         <label className="grid gap-2 text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-apex-black/65">
           Nome
           <input
-            name="name"
             type="text"
-            autoComplete="name"
-            required
-            placeholder="Seu nome"
+            readOnly
+            value="Cliente Exemplo"
             className={fieldClassName}
           />
         </label>
@@ -67,25 +54,19 @@ export function ContactForm() {
         <label className="grid gap-2 text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-apex-black/65">
           WhatsApp
           <input
-            name="phone"
             type="tel"
-            inputMode="tel"
-            autoComplete="tel"
-            required
-            placeholder="(11) 99999-9999"
+            readOnly
+            value="(11) 00000-0000"
             className={fieldClassName}
           />
         </label>
 
         <label className="grid gap-2 text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-apex-black/65">
           Veículo
-          <input
-            name="vehicle"
-            type="text"
-            required
-            placeholder="Marca e modelo"
-            className={fieldClassName}
-          />
+          <select name="vehicle" required defaultValue="" className={fieldClassName}>
+            <option value="" disabled>Selecione um veículo de exemplo</option>
+            {demoVehicles.map((vehicle) => <option key={vehicle}>{vehicle}</option>)}
+          </select>
         </label>
 
         <label className="grid gap-2 text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-apex-black/65">
@@ -111,12 +92,10 @@ export function ContactForm() {
 
       <label className="mt-5 grid gap-2 text-[0.62rem] font-extrabold uppercase tracking-[0.16em] text-apex-black/65">
         Observações
-        <textarea
-          name="message"
-          rows={5}
-          placeholder="Conte brevemente o que você busca"
-          className={`${fieldClassName} resize-y py-4`}
-        />
+        <select name="message" defaultValue="" className={fieldClassName}>
+          <option value="">Sem observações</option>
+          {demoNotes.map((note) => <option key={note}>{note}</option>)}
+        </select>
       </label>
 
       <button
@@ -133,8 +112,22 @@ export function ContactForm() {
         aria-live="polite"
         className="mt-4 min-h-5 text-xs font-semibold text-apex-black/55"
       >
-        {status}
+        {preview ? "Prévia pronta. Nenhuma mensagem foi enviada." : ""}
       </p>
+
+      {preview && (
+        <div className="border-t border-apex-black/15 pt-4">
+          <p className="whitespace-pre-line text-sm text-apex-black">{preview}</p>
+          <a
+            href={`https://wa.me/?text=${encodeURIComponent(preview)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 inline-flex min-h-12 items-center font-bold text-apex-red-action underline"
+          >
+            Abrir exemplo no WhatsApp (nova aba)
+          </a>
+        </div>
+      )}
     </form>
   );
 }

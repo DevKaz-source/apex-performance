@@ -31,8 +31,8 @@ export function Results() {
           </div>
 
           <p className="max-w-md text-sm leading-7 text-white/55 lg:col-span-3 lg:text-base">
-            Arraste o controle sobre a imagem para comparar o acabamento antes
-            e depois do processo demonstrativo.
+            Arraste o controle ou use as setas do teclado para comparar o
+            acabamento antes e depois do processo demonstrativo.
           </p>
         </div>
 

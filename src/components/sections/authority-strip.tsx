@@ -12,6 +12,7 @@ export function AuthorityStrip() {
           <p className="text-[0.62rem] font-extrabold uppercase leading-5 tracking-[0.22em] text-white/55">
             Padrão Apex
             <span className="block text-white">Precisão sem atalhos</span>
+            <span className="block">Indicadores fictícios</span>
           </p>
         </div>
 
@@ -33,10 +34,6 @@ export function AuthorityStrip() {
         </div>
       </Container>
 
-      <p className="sr-only">
-        Os indicadores apresentados são ilustrativos para este projeto de
-        portfólio.
-      </p>
     </aside>
   );
 }
