@@ -88,7 +88,7 @@ export function Contact() {
                 title="Mapa demonstrativo da região da Apex Performance"
                 src={siteConfig.contact.mapEmbed}
                 loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
+                referrerPolicy="no-referrer"
                 className="absolute inset-0 h-full w-full opacity-75"
                 style={{
                   filter: "grayscale(1) contrast(1.2) brightness(0.7)",
@@ -117,15 +117,15 @@ export function Contact() {
             </h3>
 
             <p className="mt-5 max-w-xl text-sm leading-7 text-apex-black/55">
-              Preencha os dados e o site preparará uma mensagem organizada para
-              continuar o atendimento pelo WhatsApp.
+              Selecione dados fictícios para visualizar uma mensagem de exemplo.
+              Se quiser, você pode abri-la no WhatsApp, sem destinatário definido.
             </p>
 
             <ContactForm />
 
             <p className="mt-5 border-t border-apex-black/15 pt-5 text-[0.58rem] font-bold uppercase leading-5 tracking-[0.14em] text-apex-black/35">
-              * Formulário demonstrativo. Nenhum dado é armazenado por este
-              site.
+              * Contatos, endereço e horários ilustrativos. Este formulário aceita somente
+              exemplos e não envia nem armazena dados pessoais.
             </p>
           </div>
         </div>
